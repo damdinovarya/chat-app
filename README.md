@@ -1,2 +1,28 @@
-# chat-app
-ts, react, vite, socket.io
+# Chat App (React + Vite + Socket.IO)
+
+Чат в реальном времени: логин по нику, список комнат, вход/выход из комнаты и обмен сообщениями. Общие типы шарятся между клиентом и сервером.
+
+# Инструменты
+- **Client:** React, Vite, TypeScript
+- **Server:** Node.js, Socket.IO, Express, TS
+- **Shared:** общие TS-типы событий и моделей
+
+## Возможности
+- Логин с валидацией ника
+- Список комнат (автообновление при создании/входе/выходе)
+- Создание/вход в комнату, выход из комнаты
+- Чат внутри комнаты (broadcast по комнате)
+
+## Запуск
+### 1) Клиент
+```bash
+cd client
+pnpm install
+pnpm run dev
+```
+### 2) Сервер
+```bash
+cd server
+pnpm install
+pnpm run watch
+```
